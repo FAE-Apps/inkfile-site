@@ -47,7 +47,7 @@ support = f"""<p>Inkfile keeps a tattoo artist's studio records on their own iPh
 <p><strong>How do I cancel or change my subscription?</strong><br>Go to <a href="https://apps.apple.com/account/subscriptions">your App Store subscriptions</a>, or in the app open the Pro screen and tap Manage subscription. Cancel at least 24 hours before the period ends to avoid the next charge; Pro stays on until the end of the period you paid for.</p>
 <p><strong>I bought Pro on another device. How do I get it here?</strong><br>Open the Pro screen and tap Restore purchases while signed in with the same Apple ID.</p>
 <p><strong>Where are my records stored?</strong><br>Only on your device, encrypted. They aren't in iCloud or device backups, and we never receive them. Use Settings › Backup &amp; export to keep your own encrypted backup.</p>
-<p><strong>Is Inkfile legal or medical advice?</strong><br>No. Inkfile is a record-keeping tool. Consent and aftercare templates are starting points; you decide what your state or county requires.</p>
+<p><strong>Does Inkfile give legal or medical advice?</strong><br>No. Inkfile is a record-keeping tool. Consent and aftercare templates are starting points; you decide what your state or county requires.</p>
 """
 (OUT / 'index.html').write_text(page('Inkfile', 'Support', support))
 (OUT / 'support.html').write_text(page('Inkfile', 'Support', support))
